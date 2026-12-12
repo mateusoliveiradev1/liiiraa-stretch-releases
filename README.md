@@ -2,6 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/mateusoliveiradev1/liiiraa-stretch-releases/releases/latest/download/LiiiraaStretch-win-Setup.exe"><img alt="Baixar" src="https://img.shields.io/badge/%E2%AC%87%20Baixar-instalador%20para%20Windows-F0444F?style=for-the-badge"></a>
+  <a href="https://liiiraa-stretch.vercel.app"><img alt="Site" src="https://img.shields.io/badge/site-liiiraa--stretch.vercel.app-2B3FA0?style=for-the-badge"></a>
   <a href="https://github.com/mateusoliveiradev1/liiiraa-stretch-releases/releases/latest"><img alt="Versão" src="https://img.shields.io/github/v/release/mateusoliveiradev1/liiiraa-stretch-releases?label=vers%C3%A3o&color=FFA24A&style=for-the-badge"></a>
 </p>
 
